@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-	implementation minecraft.dependency('net.minecraftforge:forge:26.1-62.0.1')
+	implementation minecraft.dependency("net.minecraftforge:forge:${forge}")
 	annotationProcessor 'net.minecraftforge:eventbus-validator:7.0.1'
 	implementation "org.spongepowered:spongeapi:${api}"
 	implementation "org.spongepowered:mixin:${mixin}"
